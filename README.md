@@ -17,6 +17,7 @@
 | [0605-can-place-flowers](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0605-can-place-flowers) |
 | [1072-next-greater-node-in-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1072-next-greater-node-in-linked-list) |
 | [1396-count-servers-that-communicate](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1396-count-servers-that-communicate) |
+| [1459-apply-discount-every-n-orders](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1459-apply-discount-every-n-orders) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1486-find-the-distance-value-between-two-arrays) |
 | [1833-find-the-highest-altitude](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1833-find-the-highest-altitude) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2163-kth-distinct-string-in-an-array) |
@@ -101,6 +102,7 @@
 | [0219-contains-duplicate-ii](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0347-top-k-frequent-elements](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0398-random-pick-index](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0398-random-pick-index) |
+| [1459-apply-discount-every-n-orders](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1459-apply-discount-every-n-orders) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2163-kth-distinct-string-in-an-array) |
 | [3773-minimum-pair-removal-to-sort-array-i](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/3773-minimum-pair-removal-to-sort-array-i) |
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
@@ -322,6 +324,7 @@
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0225-implement-stack-using-queues) |
 | [0838-design-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0838-design-linked-list) |
+| [1459-apply-discount-every-n-orders](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1459-apply-discount-every-n-orders) |
 ## Queue
 |  |
 | ------- |
