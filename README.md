@@ -203,6 +203,7 @@
 | [0838-design-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0838-design-linked-list) |
 | [0908-middle-of-the-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0908-middle-of-the-linked-list) |
 | [1072-next-greater-node-in-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1072-next-greater-node-in-linked-list) |
+| [1484-linked-list-in-binary-tree](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1484-linked-list-in-binary-tree) |
 | [2182-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2182-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2236-maximum-twin-sum-of-a-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2236-maximum-twin-sum-of-a-linked-list) |
 | [2299-merge-nodes-in-between-zeros](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2299-merge-nodes-in-between-zeros) |
@@ -246,6 +247,7 @@
 | [0110-balanced-binary-tree](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0110-balanced-binary-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [1484-linked-list-in-binary-tree](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1484-linked-list-in-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -254,6 +256,7 @@
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [1396-count-servers-that-communicate](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1396-count-servers-that-communicate) |
+| [1484-linked-list-in-binary-tree](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1484-linked-list-in-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -261,6 +264,7 @@
 | [0110-balanced-binary-tree](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0110-balanced-binary-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [1484-linked-list-in-binary-tree](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1484-linked-list-in-binary-tree) |
 ## Combinatorics
 |  |
 | ------- |
