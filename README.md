@@ -130,6 +130,7 @@
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1486-find-the-distance-value-between-two-arrays) |
 | [2236-maximum-twin-sum-of-a-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2236-maximum-twin-sum-of-a-linked-list) |
 | [4177-reverse-string-prefix](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4177-reverse-string-prefix) |
+| [4264-first-matching-character-from-both-ends](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4264-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
@@ -153,6 +154,7 @@
 | [3207-make-three-strings-equal](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/3207-make-three-strings-equal) |
 | [3811-reverse-degree-of-a-string](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/3811-reverse-degree-of-a-string) |
 | [4177-reverse-string-prefix](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4177-reverse-string-prefix) |
+| [4264-first-matching-character-from-both-ends](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4264-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
 | ------- |
