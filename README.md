@@ -153,6 +153,7 @@
 | [3174-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/3174-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3207-make-three-strings-equal](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/3207-make-three-strings-equal) |
 | [3811-reverse-degree-of-a-string](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/3811-reverse-degree-of-a-string) |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/3860-resulting-string-after-adjacent-removals) |
 | [4177-reverse-string-prefix](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4177-reverse-string-prefix) |
 | [4264-first-matching-character-from-both-ends](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4264-first-matching-character-from-both-ends) |
 ## Simulation
@@ -165,6 +166,7 @@
 | [3625-stone-removal-game](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/3625-stone-removal-game) |
 | [3773-minimum-pair-removal-to-sort-array-i](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/3773-minimum-pair-removal-to-sort-array-i) |
 | [3811-reverse-degree-of-a-string](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/3811-reverse-degree-of-a-string) |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -242,6 +244,7 @@
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 | [2236-maximum-twin-sum-of-a-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2236-maximum-twin-sum-of-a-linked-list) |
 | [2573-remove-nodes-from-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2573-remove-nodes-from-linked-list) |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Tree
 |  |
 | ------- |
