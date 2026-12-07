@@ -90,6 +90,7 @@
 | [0241-different-ways-to-add-parentheses](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0241-different-ways-to-add-parentheses) |
 | [0279-perfect-squares](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0279-perfect-squares) |
 | [0300-longest-increasing-subsequence](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0300-longest-increasing-subsequence) |
+| [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [4041-climbing-stairs-ii](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4041-climbing-stairs-ii) |
 ## Hash Table
 |  |
@@ -147,6 +148,7 @@
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 | [2039-sum-game](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2039-sum-game) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2163-kth-distinct-string-in-an-array) |
+| [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [2496-count-days-spent-together](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2496-count-days-spent-together) |
 | [3019-furthest-point-from-origin](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/3019-furthest-point-from-origin) |
@@ -177,6 +179,7 @@
 | [0605-can-place-flowers](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0605-can-place-flowers) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0957-minimum-add-to-make-parentheses-valid) |
 | [2039-sum-game](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2039-sum-game) |
+| [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2212-removing-minimum-and-maximum-from-array) |
 | [4147-minimum-cost-to-acquire-required-items](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4147-minimum-cost-to-acquire-required-items) |
 ## Game Theory
