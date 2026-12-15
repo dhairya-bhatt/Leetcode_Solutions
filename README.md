@@ -24,6 +24,7 @@
 | [1459-apply-discount-every-n-orders](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1459-apply-discount-every-n-orders) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1486-find-the-distance-value-between-two-arrays) |
 | [1833-find-the-highest-altitude](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1833-find-the-highest-altitude) |
+| [2103-find-all-groups-of-farmland](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2103-find-all-groups-of-farmland) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2210-find-target-indices-after-sorting-array) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2212-removing-minimum-and-maximum-from-array) |
@@ -280,6 +281,7 @@
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [1396-count-servers-that-communicate](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1396-count-servers-that-communicate) |
 | [1484-linked-list-in-binary-tree](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1484-linked-list-in-binary-tree) |
+| [2103-find-all-groups-of-farmland](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2103-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
@@ -319,6 +321,7 @@
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0279-perfect-squares](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0279-perfect-squares) |
 | [1396-count-servers-that-communicate](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1396-count-servers-that-communicate) |
+| [2103-find-all-groups-of-farmland](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2103-find-all-groups-of-farmland) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -350,6 +353,7 @@
 | [0048-rotate-image](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0073-set-matrix-zeroes) |
 | [1396-count-servers-that-communicate](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1396-count-servers-that-communicate) |
+| [2103-find-all-groups-of-farmland](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2103-find-all-groups-of-farmland) |
 ## Design
 |  |
 | ------- |
