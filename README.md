@@ -39,6 +39,7 @@
 | [3950-maximum-k-to-sort-a-permutation](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/3950-maximum-k-to-sort-a-permutation) |
 | [4041-climbing-stairs-ii](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4041-climbing-stairs-ii) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4080-smallest-missing-multiple-of-k) |
+| [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [4107-find-missing-elements](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4107-find-missing-elements) |
 | [4256-construct-uniform-parity-array-i](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4256-construct-uniform-parity-array-i) |
 | [4258-construct-uniform-parity-array-ii](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4258-construct-uniform-parity-array-ii) |
@@ -98,6 +99,7 @@
 | [0300-longest-increasing-subsequence](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [4041-climbing-stairs-ii](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4041-climbing-stairs-ii) |
+| [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
