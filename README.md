@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0001-two-sum) |
+| [0027-remove-element](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0027-remove-element) |
 | [0048-rotate-image](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0073-set-matrix-zeroes) |
@@ -136,6 +137,7 @@
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0027-remove-element](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0027-remove-element) |
 | [0141-linked-list-cycle](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0234-palindrome-linked-list) |
