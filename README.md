@@ -25,6 +25,7 @@
 | [1459-apply-discount-every-n-orders](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1459-apply-discount-every-n-orders) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1486-find-the-distance-value-between-two-arrays) |
 | [1833-find-the-highest-altitude](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1833-find-the-highest-altitude) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2103-find-all-groups-of-farmland](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2103-find-all-groups-of-farmland) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2210-find-target-indices-after-sorting-array) |
@@ -143,6 +144,7 @@
 | [0234-palindrome-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0234-palindrome-linked-list) |
 | [0908-middle-of-the-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0908-middle-of-the-linked-list) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1486-find-the-distance-value-between-two-arrays) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2236-maximum-twin-sum-of-a-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2236-maximum-twin-sum-of-a-linked-list) |
 | [4177-reverse-string-prefix](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4177-reverse-string-prefix) |
 | [4264-first-matching-character-from-both-ends](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4264-first-matching-character-from-both-ends) |
@@ -163,6 +165,7 @@
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 | [1954-replace-all-digits-with-characters](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1954-replace-all-digits-with-characters) |
 | [2039-sum-game](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2039-sum-game) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2243-check-if-all-as-appears-before-all-bs) |
