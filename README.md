@@ -30,6 +30,7 @@
 | [2163-kth-distinct-string-in-an-array](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2210-find-target-indices-after-sorting-array) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2212-removing-minimum-and-maximum-from-array) |
+| [2227-sum-of-subarray-ranges](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2227-sum-of-subarray-ranges) |
 | [2342-minimum-average-difference](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2342-minimum-average-difference) |
 | [2844-sum-of-squares-of-special-elements](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2844-sum-of-squares-of-special-elements) |
 | [3347-distribute-elements-into-two-arrays-i](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/3347-distribute-elements-into-two-arrays-i) |
@@ -266,6 +267,7 @@
 | [1072-next-greater-node-in-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1072-next-greater-node-in-linked-list) |
 | [1078-remove-outermost-parentheses](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1078-remove-outermost-parentheses) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
+| [2227-sum-of-subarray-ranges](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2227-sum-of-subarray-ranges) |
 | [2236-maximum-twin-sum-of-a-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2236-maximum-twin-sum-of-a-linked-list) |
 | [2573-remove-nodes-from-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2573-remove-nodes-from-linked-list) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/3860-resulting-string-after-adjacent-removals) |
@@ -320,6 +322,7 @@
 |  |
 | ------- |
 | [1072-next-greater-node-in-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1072-next-greater-node-in-linked-list) |
+| [2227-sum-of-subarray-ranges](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2227-sum-of-subarray-ranges) |
 | [2573-remove-nodes-from-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2573-remove-nodes-from-linked-list) |
 ## Breadth-First Search
 |  |
