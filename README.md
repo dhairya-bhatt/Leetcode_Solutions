@@ -24,6 +24,7 @@
 | [1396-count-servers-that-communicate](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1396-count-servers-that-communicate) |
 | [1459-apply-discount-every-n-orders](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1459-apply-discount-every-n-orders) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1486-find-the-distance-value-between-two-arrays) |
+| [1570-final-prices-with-a-special-discount-in-a-shop](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1570-final-prices-with-a-special-discount-in-a-shop) |
 | [1833-find-the-highest-altitude](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1833-find-the-highest-altitude) |
 | [2093-check-if-string-is-a-prefix-of-array](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2103-find-all-groups-of-farmland](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2103-find-all-groups-of-farmland) |
@@ -266,6 +267,7 @@
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0957-minimum-add-to-make-parentheses-valid) |
 | [1072-next-greater-node-in-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1072-next-greater-node-in-linked-list) |
 | [1078-remove-outermost-parentheses](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1078-remove-outermost-parentheses) |
+| [1570-final-prices-with-a-special-discount-in-a-shop](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1570-final-prices-with-a-special-discount-in-a-shop) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 | [2227-sum-of-subarray-ranges](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2227-sum-of-subarray-ranges) |
 | [2236-maximum-twin-sum-of-a-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2236-maximum-twin-sum-of-a-linked-list) |
@@ -322,6 +324,7 @@
 |  |
 | ------- |
 | [1072-next-greater-node-in-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1072-next-greater-node-in-linked-list) |
+| [1570-final-prices-with-a-special-discount-in-a-shop](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1570-final-prices-with-a-special-discount-in-a-shop) |
 | [2227-sum-of-subarray-ranges](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2227-sum-of-subarray-ranges) |
 | [2573-remove-nodes-from-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2573-remove-nodes-from-linked-list) |
 ## Breadth-First Search
