@@ -66,6 +66,7 @@
 | [0241-different-ways-to-add-parentheses](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0241-different-ways-to-add-parentheses) |
 | [0258-add-digits](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0258-add-digits) |
 | [0279-perfect-squares](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0279-perfect-squares) |
+| [0292-nim-game](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0292-nim-game) |
 | [0398-random-pick-index](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0398-random-pick-index) |
 | [0415-add-strings](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0415-add-strings) |
 | [0445-add-two-numbers-ii](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0445-add-two-numbers-ii) |
@@ -210,6 +211,7 @@
 ## Game Theory
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0292-nim-game) |
 | [2039-sum-game](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2039-sum-game) |
 ## Counting
 |  |
@@ -423,4 +425,20 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0347-top-k-frequent-elements) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
