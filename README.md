@@ -45,6 +45,7 @@
 | [4080-smallest-missing-multiple-of-k](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4080-smallest-missing-multiple-of-k) |
 | [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [4107-find-missing-elements](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4107-find-missing-elements) |
+| [4212-toggle-light-bulbs](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4212-toggle-light-bulbs) |
 | [4256-construct-uniform-parity-array-i](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4256-construct-uniform-parity-array-i) |
 | [4258-construct-uniform-parity-array-ii](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4258-construct-uniform-parity-array-ii) |
 | [4284-smallest-stable-index-i](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4284-smallest-stable-index-i) |
@@ -128,6 +129,7 @@
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4080-smallest-missing-multiple-of-k) |
 | [4107-find-missing-elements](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4107-find-missing-elements) |
+| [4212-toggle-light-bulbs](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4212-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -140,6 +142,7 @@
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4107-find-missing-elements](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4107-find-missing-elements) |
+| [4212-toggle-light-bulbs](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4212-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -195,6 +198,7 @@
 | [3773-minimum-pair-removal-to-sort-array-i](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/3773-minimum-pair-removal-to-sort-array-i) |
 | [3811-reverse-degree-of-a-string](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/3811-reverse-degree-of-a-string) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/3860-resulting-string-after-adjacent-removals) |
+| [4212-toggle-light-bulbs](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/4212-toggle-light-bulbs) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
