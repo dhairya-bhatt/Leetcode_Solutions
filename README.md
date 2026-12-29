@@ -164,6 +164,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0049-group-anagrams](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0049-group-anagrams) |
 | [0241-different-ways-to-add-parentheses](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0241-different-ways-to-add-parentheses) |
+| [0257-binary-tree-paths](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0257-binary-tree-paths) |
 | [0415-add-strings](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0415-add-strings) |
 | [0500-keyboard-row](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0500-keyboard-row) |
 | [0504-base-7](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0504-base-7) |
@@ -294,6 +295,7 @@
 | [0110-balanced-binary-tree](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0110-balanced-binary-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0257-binary-tree-paths](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0257-binary-tree-paths) |
 | [1484-linked-list-in-binary-tree](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1484-linked-list-in-binary-tree) |
 ## Depth-First Search
 |  |
@@ -304,6 +306,7 @@
 | [0110-balanced-binary-tree](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0110-balanced-binary-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0257-binary-tree-paths](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0257-binary-tree-paths) |
 | [1396-count-servers-that-communicate](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1396-count-servers-that-communicate) |
 | [1484-linked-list-in-binary-tree](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1484-linked-list-in-binary-tree) |
 | [2103-find-all-groups-of-farmland](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/2103-find-all-groups-of-farmland) |
@@ -316,6 +319,7 @@
 | [0110-balanced-binary-tree](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0110-balanced-binary-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0257-binary-tree-paths](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0257-binary-tree-paths) |
 | [1484-linked-list-in-binary-tree](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1484-linked-list-in-binary-tree) |
 ## Combinatorics
 |  |
@@ -376,6 +380,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0257-binary-tree-paths](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0257-binary-tree-paths) |
 ## Matrix
 |  |
 | ------- |
