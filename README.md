@@ -455,4 +455,8 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/0292-nim-game) |
+## Graph Theory
+|  |
+| ------- |
+| [1916-find-center-of-star-graph](https://github.com/dhairya-bhatt/Leetcode_Solutions/tree/master/1916-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
